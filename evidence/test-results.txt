@@ -1,0 +1,7 @@
+PASS: Lab 10 - catalog data comes from MariaDB
+PASS: Lab 10 - power function handles positive, zero and negative exponents
+PASS: Lab 10 - zero to a negative power returns a validation error
+PASS: Lab 10 - Person/Professor inheritance demo and real SHOW DATABASES
+PASS: Lab 10 - create, persist, update and delete a real order
+PASS: Lab 10 - server rejects invalid email and missing CSRF token
+PASS: Both applications - mobile layout and no uncaught JavaScript errors
